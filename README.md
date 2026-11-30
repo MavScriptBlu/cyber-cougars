@@ -1,3 +1,5 @@
+> **Heads up:** this is the real Cyber Cougars app, due to Troy before the end of 2026. See [PROJECT.md](PROJECT.md).
+
 # CODING AGENTS: READ THIS FIRST
 
 This is a **handoff bundle** from Claude Design (claude.ai/design).
